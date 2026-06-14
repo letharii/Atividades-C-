@@ -1,0 +1,14 @@
+C:\Users\ADMIN\Desktop\Pasta\Nota\bin\Debug\net10.0\SomaInteiros.exe
+C:\Users\ADMIN\Desktop\Pasta\Nota\bin\Debug\net10.0\SomaInteiros.deps.json
+C:\Users\ADMIN\Desktop\Pasta\Nota\bin\Debug\net10.0\SomaInteiros.runtimeconfig.json
+C:\Users\ADMIN\Desktop\Pasta\Nota\bin\Debug\net10.0\SomaInteiros.dll
+C:\Users\ADMIN\Desktop\Pasta\Nota\bin\Debug\net10.0\SomaInteiros.pdb
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.dll
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\refint\SomaInteiros.dll
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.pdb
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\SomaInteiros.genruntimeconfig.cache
+C:\Users\ADMIN\Desktop\Pasta\Nota\obj\Debug\net10.0\ref\SomaInteiros.dll
