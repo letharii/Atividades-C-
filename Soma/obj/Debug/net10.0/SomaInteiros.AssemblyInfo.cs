@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SomaInteiros")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a54453863e44c00b7875e39f03c10a1c99038512")]
 [assembly: System.Reflection.AssemblyProductAttribute("SomaInteiros")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SomaInteiros")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ADMIN\\Desktop\\Pasta\\Senha\\SomaInteiros.csproj": {}
+    "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Senha\\SomaInteiros.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ADMIN\\Desktop\\Pasta\\Senha\\SomaInteiros.csproj": {
+    "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Senha\\SomaInteiros.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Senha\\SomaInteiros.csproj",
+        "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Senha\\SomaInteiros.csproj",
         "projectName": "SomaInteiros",
-        "projectPath": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Senha\\SomaInteiros.csproj",
+        "projectPath": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Senha\\SomaInteiros.csproj",
         "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Senha\\obj\\",
+        "outputPath": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Senha\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ADMIN\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Cadastro\\SomaInteiros.csproj",
+      "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Cadastro\\SomaInteiros.csproj",
       "projectName": "SomaInteiros",
-      "projectPath": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Cadastro\\SomaInteiros.csproj",
+      "projectPath": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Cadastro\\SomaInteiros.csproj",
       "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ADMIN\\Desktop\\Pasta\\Cadastro\\obj\\",
+      "outputPath": "C:\\Users\\ADMIN\\Desktop\\outra pasta\\Atividades-C-\\Cadastro\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ADMIN\\AppData\\Roaming\\NuGet\\NuGet.Config"
